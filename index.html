@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neither Gone nor Going On - Introduction</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* 高级感动态横幅，保持咱们的暖白底色和暗红边框 */
+        .quote-banner {
+            background-color: #ffffff;
+            border-left: 4px solid #8b1c1c; /* 暗红强调色 */
+            padding: 20px 30px;
+            margin: 40px auto;
+            max-width: 800px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .quote-banner:hover {
+            box-shadow: 0 6px 20px rgba(139, 28, 28, 0.15);
+            transform: translateY(-2px);
+        }
+        .quote-banner p {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 1.15rem;
+            color: #1a1a1a;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <div class="container">
+        <!-- id="logo" 供 jQuery 抓取 -->
+        <a class="navbar-brand" href="index.html" id="logo">J.Z.</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="index.html">Introduction</a></li>
+            <li class="nav-item"><a class="nav-link" href="gallery.html">The Frames</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Methodology</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero-section" style="margin-top: 80px;">
+        <div class="container">
+            <h1 class="hero-title">Neither Gone nor Going On</h1>
+            <p class="hero-subtitle">"Frames, Loss and Memory in Italian Documentary Photography."</p>
+            <p class="mt-4 text-muted" style="font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase;">Final Project · Jim Zhao · December 2026</p>
+        </div>
+    </header>
+
+    <!-- 🎯 新增：动态名言横幅 -->
+    <div class="container text-center">
+        <div id="quoteBanner" class="quote-banner">
+            <p id="quoteText">Loading profound thought...</p>
+        </div>
+    </div>
+
+    <main class="container mb-5">
+        <div class="row align-items-center mb-5">
+            <div class="col-md-6">
+                <img src="Image/gentile.jpg" class="interactive-img" alt="Tony Gentile Contact Sheet" data-bs-toggle="modal" data-bs-target="#imageModal">
+                <p class="text-center text-muted mt-3" style="font-size: 0.85rem; font-style: italic;">Tony Gentile, contact sheet, Palermo, 27 March 1992.</p>
+            </div>
+            <div class="col-md-6 frame-text px-md-5">
+                <span class="frame-category">The Starting Point</span>
+                <h2 class="mb-4">Frames Within the Frame</h2>
+                <p>Many of the photographs I studied this semester contain a second frame inside the first: a doorway, a window, a barred opening, the edge of a wall. In documentary photography, this does more than organise the picture.</p>
+                <p>It tells us where the subject stands, inside or outside, and quietly where we stand in relation to them. Every documentary photograph reaches us through frames of its own, and each of those frames carries an illusion.</p>
+                <p class="fw-bold mt-4">Three such frames recur in this portfolio:</p>
+                <ul class="mt-2">
+                    <li class="mb-2"><strong>Pose:</strong> which makes us ask whether a picture was staged.</li>
+                    <li class="mb-2"><strong>Threshold:</strong> the door or wall that seems to set a life apart from ours.</li>
+                    <li class="mb-2"><strong>Tone:</strong> black and white or colour, which seems to tell us how long ago a moment happened.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+
+    <div class="modal fade" id="imageModal" tabindex="-1">
+      <div class="modal-dialog modal-xl modal-dialog-centered">
+        <div class="modal-content bg-transparent border-0">
+          <div class="modal-body text-center p-0">
+            <img src="Image/gentile.jpg" class="img-fluid" alt="Zoomed Image">
+            <button type="button" class="btn btn-light mt-3" data-bs-dismiss="modal">Close Image</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <footer class="text-center">
+        <div class="container">
+            <p>© 2026 Jim Zhao. Documentary Photography and Film in Italy.</p>
+            <p style="font-size: 0.75rem; color: #999;">All photographs are used for educational and academic purposes only. Copyright belongs to the original photographers.</p>
+        </div>
+    </footer>
+
+    <!-- 引入 jQuery -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- 🎯 新增的交互逻辑 -->
+        <script>
+        $(document).ready(function() {
+            // 1. 页面刷新时：随机抽一个主题色
+            let themeColors = ["#8b1c1c", "#6f42c1", "#3a5a40", "#b8860b", "#1a1a1a"];
+            let randomColor = themeColors[Math.floor(Math.random() * themeColors.length)];
+            $("#logo").css("color", randomColor);
+
+            // 2. 鼠标移上去：强行变成暗红色
+            $("#logo").mouseenter(function() {
+                $(this).css("color", "#8b1c1c");
+            });
+
+            // 3. 鼠标移开：恢复成刚才随机抽到的颜色
+            $("#logo").mouseleave(function() {
+                $(this).css("color", randomColor);
+            });
+
+            // 4. 动态名言横幅
+            let quotes = [
+                "He is dead and he is going to die. — Roland Barthes",
+                "What wasn't recorded hasn't dissipated; it stands on the other side of the light.",
+                "Authenticity is necessary, but not sufficient.",
+                "The power of the staged image depends on its being real.",
+                "We see the laugh and the deaths at once."
+            ];
+            
+            let randomQuote = quotes[Math.floor(Math.random() * quotes.length)];
+            $("#quoteText").text('"' + randomQuote + '"');
+
+            // 点击横幅淡出
+            $("#quoteBanner").click(function() {
+                $(this).fadeOut(600);
+            });
+        });
+    </script>

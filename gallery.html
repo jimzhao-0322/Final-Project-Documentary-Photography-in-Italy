@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neither Gone nor Going On - Gallery</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+      <div class="container">
+        <a class="navbar-brand" href="index.html" id="logo">J.Z.</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Introduction</a></li>
+            <li class="nav-item"><a class="nav-link active" href="gallery.html">The Frames</a></li>
+            <li class="nav-item"><a class="nav-link" href="about.html">Methodology</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="container text-center" style="margin-top: 120px; margin-bottom: 60px;">
+        <h1 class="serif-font">The Three Illusions</h1>
+        <p class="text-muted fst-italic">Staged means untrue. Inside the door means apart from us. Black and white means the past is over.</p>
+    </header>
+
+    <main class="container">
+        <!-- Category One: Pose -->
+        <h2 class="text-accent border-bottom pb-2 mb-4">Category One · Pose</h2>
+        
+        <section class="row align-items-center frame-card">
+            <div class="col-md-6">
+                <img src="Image/moro.jpg" class="interactive-img" alt="Moro Polaroid" data-bs-toggle="modal" data-bs-target="#moroModal">
+            </div>
+            <div class="col-md-6 frame-text px-md-5">
+                <h3>"Staged Means Untrue"</h3>
+                <p class="text-muted fst-italic">Red Brigades, Polaroid of Aldo Moro, Rome, April 1978.</p>
+                
+                <div class="analysis-grid">
+                    <div class="analysis-label">Pose:</div>
+                    <div class="analysis-text">Staged completely by his captors. Yet the power of the staged image depends on its being real: if it were faked, it would prove nothing.</div>
+                    
+                    <div class="analysis-label">Loss:</div>
+                    <div class="analysis-text">Moro lost his freedom, then the authorship of his own image, then his life. Only one thing escaped the captors' design: his tired, level gaze into the lens.</div>
+
+                    <div class="analysis-label">Remains:</div>
+                    <div class="analysis-text">The question mark. In April the photograph answered: not yet. We read it knowing the answer. Staging here does not reduce the truth; it is the truth of captivity.</div>
+                </div>
+                
+                <!-- 🎯 交互区域：点击按钮滑出输入框 -->
+                <div class="mt-4">
+                    <button class="btn btn-sm btn-outline-dark" id="showReflectionBtn">Add Personal Reflection</button>
+                    
+                    <div id="reflectionForm" style="display: none; margin-top: 15px; padding: 15px; background-color: #f8f9fa; border-left: 3px solid #8b1c1c;">
+                        <label class="form-label text-muted" style="font-size: 0.85rem;">Your Name:</label>
+                        <input type="text" class="form-control form-control-sm mb-2" id="reflectionName" placeholder="e.g. Jim">
+                        
+                        <label class="form-label text-muted" style="font-size: 0.85rem;">Your Reflection:</label>
+                        <textarea class="form-control form-control-sm mb-2" id="reflectionText" rows="3" placeholder="What does this image mean to you?"></textarea>
+                        
+                        <button class="btn btn-sm btn-dark" id="submitReflectionBtn">Submit</button>
+                    </div>
+
+                    <div id="reflectionsList" class="mt-3"></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row align-items-center frame-card">
+            <div class="col-md-6 order-md-2">
+                <img src="Image/lipstick.jpg" class="interactive-img" alt="Two girls applying lipstick" data-bs-toggle="modal" data-bs-target="#lipstickModal">
+            </div>
+            <div class="col-md-6 order-md-1 frame-text px-md-5">
+                <h3>"A Pose Within a Pose"</h3>
+                <p class="text-muted fst-italic">Two girls applying lipstick, contemporary.</p>
+                <div class="analysis-grid">
+                    <div class="analysis-label">Pose:</div>
+                    <div class="analysis-text">Both in profile, mirrored. It looks like a film still. The girls are performing for each other, rehearsing adulthood. It is a pose within a pose.</div>
+                    <div class="analysis-label">Remains:</div>
+                    <div class="analysis-text">It traces a line: from political self-marking (like the feminist photograph) to private self-fashioning.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Two: Threshold -->
+        <h2 class="text-accent border-bottom pb-2 mt-5 mb-4">Category Two · Threshold</h2>
+        
+        <section class="row align-items-center frame-card">
+            <div class="col-md-6">
+                <img src="Image/asylum.jpg" class="interactive-img" alt="Woman in asylum" data-bs-toggle="modal" data-bs-target="#asylumModal">
+            </div>
+            <div class="col-md-6 frame-text px-md-5">
+                <h3>"Inside Means Apart"</h3>
+                <p class="text-muted fst-italic">Woman in a psychiatric hospital, Italy, 1968.</p>
+                <div class="analysis-grid">
+                    <div class="analysis-label">Threshold:</div>
+                    <div class="analysis-text">The barred window above her is the threshold she cannot cross. Here the frame within the frame is not a metaphor.</div>
+                    <div class="analysis-label">Loss:</div>
+                    <div class="analysis-text">Liberty, privacy, a name, even the simple act of wearing both shoes. She did not choose to be photographed; the makers accepted that cost to end the conditions it showed.</div>
+                    <div class="analysis-label">Remains:</div>
+                    <div class="analysis-text">Evidence that helped open the doors, ten years later, with Law 180.</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Category Three: Tone -->
+        <h2 class="text-accent border-bottom pb-2 mt-5 mb-4">Category Three · Tone</h2>
+        
+        <section class="row align-items-center frame-card">
+            <div class="col-md-6">
+                <img src="Image/afghan.jpg" class="interactive-img" alt="Afghan Girl" data-bs-toggle="modal" data-bs-target="#afghanModal">
+            </div>
+            <div class="col-md-6 frame-text px-md-5">
+                <h3>"The Most Famous Face"</h3>
+                <p class="text-muted fst-italic">Steve McCurry, Afghan Girl (Sharbat Gula), 1984.</p>
+                <div class="analysis-grid">
+                    <div class="analysis-label">Tone:</div>
+                    <div class="analysis-text">The only colour photograph. Its vibrancy makes it feel immediate, while black and white photographs seem like closed chapters.</div>
+                    <div class="analysis-label">Loss:</div>
+                    <div class="analysis-text">Control over her own face and name. For seventeen years, the world's most famous refugee was nameless to the world.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="row align-items-center frame-card">
+            <div class="col-md-6 order-md-2">
+                <img src="Image/embrace.jpg" class="interactive-img" alt="Feminist march embrace" data-bs-toggle="modal" data-bs-target="#embraceModal">
+            </div>
+            <div class="col-md-6 order-md-1 frame-text px-md-5">
+                <h3>"Political Tenderness"</h3>
+                <p class="text-muted fst-italic">Two women at a feminist demonstration, Italy, 1970s.</p>
+                <div class="analysis-grid">
+                    <div class="analysis-label">Pose:</div>
+                    <div class="analysis-text">Probably candid, but the Venus symbol on their faces is a sign they made to be seen.</div>
+                    <div class="analysis-label">Loss:</div>
+                    <div class="analysis-text">The privacy of an intimate gesture, made political in a public street.</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modals -->
+    <div class="modal fade" id="moroModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-body p-0 text-center"><img src="Image/moro.jpg" class="img-fluid"><button class="btn btn-dark mt-2 mb-2" data-bs-dismiss="modal">Close</button></div></div></div></div>
+    <div class="modal fade" id="lipstickModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-body p-0 text-center"><img src="Image/lipstick.jpg" class="img-fluid"><button class="btn btn-dark mt-2 mb-2" data-bs-dismiss="modal">Close</button></div></div></div></div>
+    <div class="modal fade" id="asylumModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-body p-0 text-center"><img src="Image/asylum.jpg" class="img-fluid"><button class="btn btn-dark mt-2 mb-2" data-bs-dismiss="modal">Close</button></div></div></div></div>
+    <div class="modal fade" id="afghanModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-body p-0 text-center"><img src="Image/afghan.jpg" class="img-fluid"><button class="btn btn-dark mt-2 mb-2" data-bs-dismiss="modal">Close</button></div></div></div></div>
+    <div class="modal fade" id="embraceModal" tabindex="-1"><div class="modal-dialog modal-lg modal-dialog-centered"><div class="modal-content"><div class="modal-body p-0 text-center"><img src="Image/embrace.jpg" class="img-fluid"><button class="btn btn-dark mt-2 mb-2" data-bs-dismiss="modal">Close</button></div></div></div></div>
+
+    <footer class="text-center mt-5">
+        <div class="container">
+            <p>© 2026 Jim Zhao. Documentary Photography and Film in Italy.</p>
+            <p style="font-size: 0.75rem; color: #999;">All photographs are used for educational and academic purposes only. Copyright belongs to the original photographers.</p>
+        </div>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        $(document).ready(function() {
+            // Logo 悬停变色 (全局生效)
+            $("#logo").hover(
+                function() { $(this).css("color", "#8b1c1c"); },
+                function() { $(this).css("color", "#000000"); }
+            );
+
+            // 画廊页：点击按钮滑出表单
+            $("#showReflectionBtn").click(function() {
+                $("#reflectionForm").slideToggle("fast");
+                if ($(this).text() === "Add Personal Reflection") {
+                    $(this).text("Hide Form");
+                } else {
+                    $(this).text("Add Personal Reflection");
+                }
+            });
+
+            // 画廊页：提交表单，动态追加留言
+            $("#submitReflectionBtn").click(function() {
+                let name = $("#reflectionName").val() || "Anonymous";
+                let text = $("#reflectionText").val();
+
+                if (text.trim() === "") {
+                    alert("Please write something before submitting.");
+                    return;
+                }
+
+                let newComment = `
+                    <div class="alert alert-light border" style="border-left: 3px solid #1a1a1a !important;">
+                        <strong>${name} wrote:</strong><br>
+                        <span class="text-muted fst-italic">"${text}"</span>
+                    </div>
+                `;
+
+                $("#reflectionsList").append(newComment).hide().fadeIn(600);
+                $("#reflectionName").val("");
+                $("#reflectionText").val("");
+                $("#reflectionForm").slideUp("fast");
+                $("#showReflectionBtn").text("Add Personal Reflection");
+            });
+        });
+    </script>
+</body>
+</html>
